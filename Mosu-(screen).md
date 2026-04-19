@@ -5,3 +5,6 @@ Launches the kinematics program
 
 # gravity
 Launches the gravity program
+
+# exit
+Exits the program
